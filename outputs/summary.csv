@@ -1,0 +1,3 @@
+skew,fills,mean_abs_inventory,max_abs_inventory,time_at_limit,end_inventory,liquidation_cost,net_ticks,drawdown_ticks
+0,2231.35,5.819733278,10,0.167795374,0.05,7.6125,-541.73,973.865
+1,1978.65,2.703386122,8.15,0,-0.15,2.9925,26.425,302.1275
